@@ -1,9 +1,10 @@
 ---
 whiskers:
-  version: 2.0.0
+  version: 2.5.1
   matrix:
     - flavor
-  filename: "themes/{{flavor.identifier}}.json"
+    - accent
+  filename: "themes/{{flavor.identifier}}/Catppuccin {{flavor.name}} {{accent | capitalize}}.json"
 ---
 {%- set palette = flavor.colors -%}
 {
@@ -34,8 +35,8 @@ whiskers:
         ],
         "BORDER_FOCUS": [
             "Border (focused input)",
-            "#{{ palette.rosewater.hex }}",
-            "#{{ palette.rosewater.hex }}",
+            "#{{ palette[accent].hex }}",
+            "#{{ palette[accent].hex }}",
             "--border-focus"
         ],
         "BORDER_STRONG": [
@@ -151,8 +152,8 @@ whiskers:
         ],
         "FG_LINK": [
             "Text (link)",
-            "#{{ palette.rosewater.hex }}",
-            "#{{ palette.rosewater.hex }}",
+            "#{{ palette[accent].hex }}",
+            "#{{ palette[accent].hex }}",
             "--fg-link"
         ],
         "FG_SUBTLE": [
@@ -211,8 +212,8 @@ whiskers:
         ],
         "HIGHLIGHT_FG": [
             "Highlight text",
-            "#{{ palette.rosewater.hex }}",
-            "#{{ palette.rosewater.hex }}",
+            "#{{ palette[accent].hex }}",
+            "#{{ palette[accent].hex }}",
             "--highlight-fg"
         ],
         "SCROLLBAR_BG": [
@@ -241,8 +242,8 @@ whiskers:
         ],
         "SELECTED_FG": [
             "Selected Fg",
-            "#{{ palette.rosewater.hex }}",
-            "#{{ palette.rosewater.hex }}",
+            "#{{ palette[accent].hex }}",
+            "#{{ palette[accent].hex }}",
             "--selected-fg"
         ],
         "SHADOW": [
@@ -289,8 +290,8 @@ whiskers:
         ],
         "STATE_NEW": [
             "New",
-            "#{{ palette.sky.hex }}",
-            "#{{ palette.sky.hex }}",
+            "#{{ palette[accent].hex }}",
+            "#{{ palette[accent].hex }}",
             "--state-new"
         ],
         "STATE_REVIEW": [

@@ -1,0 +1,305 @@
+{
+    "colors": {
+        "ACCENT_CARD": [
+            "Card mode",
+            "#1e66f5",
+            "#1e66f5",
+            "--accent-card"
+        ],
+        "ACCENT_DANGER": [
+            "Danger",
+            "#d20f39",
+            "#d20f39",
+            "--accent-danger"
+        ],
+        "ACCENT_NOTE": [
+            "Note mode",
+            "#40a02b",
+            "#40a02b",
+            "--accent-note"
+        ],
+        "BORDER": [
+            "Border",
+            "#bcc0cc",
+            "#bcc0cc",
+            "--border"
+        ],
+        "BORDER_FOCUS": [
+            "Border (focused input)",
+            "#dd7878",
+            "#dd7878",
+            "--border-focus"
+        ],
+        "BORDER_STRONG": [
+            "Border (strong)",
+            "#acb0be",
+            "#acb0be",
+            "--border-strong"
+        ],
+        "BORDER_SUBTLE": [
+            "Border (subtle)",
+            "#eff1f5",
+            "#eff1f5",
+            "--border-subtle"
+        ],
+        "BUTTON_BG": [
+            "Button background",
+            "#ccd0da",
+            "#ccd0da",
+            "--button-bg"
+        ],
+        "BUTTON_DISABLED": [
+            "Button background (disabled)",
+            "#ccd0da",
+            "#ccd0da",
+            "--button-disabled"
+        ],
+        "BUTTON_HOVER": [
+            "Button background (hover)",
+            "#bcc0cc",
+            "#bcc0cc",
+            [
+                "--button-gradient-start",
+                "--button-gradient-end"
+            ]
+        ],
+        "BUTTON_HOVER_BORDER": [
+            "Button border (hover)",
+            "#acb0be",
+            "#acb0be",
+            "--button-hover-border"
+        ],
+        "BUTTON_PRIMARY_BG": [
+            "Button Primary Bg",
+            "#1e66f5",
+            "#1e66f5",
+            "--button-primary-bg"
+        ],
+        "BUTTON_PRIMARY_DISABLED": [
+            "Button Primary Disabled",
+            "#9dbcfb",
+            "#9dbcfb",
+            "--button-primary-disabled"
+        ],
+        "BUTTON_PRIMARY_GRADIENT_END": [
+            "Button Primary Gradient End",
+            "#6e9cf8",
+            "#6e9cf8",
+            "--button-primary-gradient-end"
+        ],
+        "BUTTON_PRIMARY_GRADIENT_START": [
+            "Button Primary Gradient Start",
+            "#1e66f5",
+            "#1e66f5",
+            "--button-primary-gradient-start"
+        ],
+        "CANVAS": [
+            "Background",
+            "#eff1f5",
+            "#eff1f5",
+            "--canvas"
+        ],
+        "CANVAS_CODE": [
+            "Code editor background",
+            "#e6e9ef",
+            "#e6e9ef",
+            "--canvas-code"
+        ],
+        "CANVAS_ELEVATED": [
+            "Review",
+            "#e6e9ef",
+            "#e6e9ef",
+            "--canvas-elevated"
+        ],
+        "CANVAS_INSET": [
+            "Background (inset)",
+            "#dce0e8",
+            "#dce0e8",
+            "--canvas-inset"
+        ],
+        "CANVAS_OVERLAY": [
+            "Background (menu & tooltip)",
+            "#e6e9ef",
+            "#e6e9ef",
+            "--canvas-overlay"
+        ],
+        "FG": [
+            "Text",
+            "#4c4f69",
+            "#4c4f69",
+            "--fg"
+        ],
+        "FG_DISABLED": [
+            "Text (disabled)",
+            "#6c6f85",
+            "#6c6f85",
+            "--fg-disabled"
+        ],
+        "FG_FAINT": [
+            "Text (faint)",
+            "#7c7f93",
+            "#7c7f93",
+            "--fg-faint"
+        ],
+        "FG_LINK": [
+            "Text (link)",
+            "#dd7878",
+            "#dd7878",
+            "--fg-link"
+        ],
+        "FG_SUBTLE": [
+            "Text (subtle)",
+            "#5c5f77",
+            "#5c5f77",
+            "--fg-subtle"
+        ],
+        "FLAG_1": [
+            "Flag 1",
+            "#d20f39",
+            "#d20f39",
+            "--flag-1"
+        ],
+        "FLAG_2": [
+            "Flag 2",
+            "#fe640b",
+            "#fe640b",
+            "--flag-2"
+        ],
+        "FLAG_3": [
+            "Flag 3",
+            "#40a02b",
+            "#40a02b",
+            "--flag-3"
+        ],
+        "FLAG_4": [
+            "Flag 4",
+            "#1e66f5",
+            "#1e66f5",
+            "--flag-4"
+        ],
+        "FLAG_5": [
+            "Flag 5",
+            "#8839ef",
+            "#8839ef",
+            "--flag-5"
+        ],
+        "FLAG_6": [
+            "Flag 6",
+            "#04a5e5",
+            "#04a5e5",
+            "--flag-6"
+        ],
+        "FLAG_7": [
+            "Flag 7",
+            "#7287fd",
+            "#7287fd",
+            "--flag-7"
+        ],
+        "HIGHLIGHT_BG": [
+            "Highlight background",
+            "#ccd0da",
+            "#ccd0da",
+            "--highlight-bg"
+        ],
+        "HIGHLIGHT_FG": [
+            "Highlight text",
+            "#dd7878",
+            "#dd7878",
+            "--highlight-fg"
+        ],
+        "SCROLLBAR_BG": [
+            "Scrollbar background",
+            "#eff1f5",
+            "#eff1f5",
+            "--scrollbar-bg"
+        ],
+        "SCROLLBAR_BG_ACTIVE": [
+            "Scrollbar background (active)",
+            "#ccd0da",
+            "#ccd0da",
+            "--scrollbar-bg-active"
+        ],
+        "SCROLLBAR_BG_HOVER": [
+            "Scrollbar background (hover)",
+            "#eff1f5",
+            "#eff1f5",
+            "--scrollbar-bg-hover"
+        ],
+        "SELECTED_BG": [
+            "Selected Bg",
+            "#ccd0da",
+            "#ccd0da",
+            "--selected-bg"
+        ],
+        "SELECTED_FG": [
+            "Selected Fg",
+            "#dd7878",
+            "#dd7878",
+            "--selected-fg"
+        ],
+        "SHADOW": [
+            "Shadow",
+            "#eff1f5",
+            "#eff1f5",
+            "--shadow"
+        ],
+        "SHADOW_FOCUS": [
+            "Shadow (focused input)",
+            "#fe640b",
+            "#fe640b",
+            "--shadow-focus"
+        ],
+        "SHADOW_INSET": [
+            "Shadow (inset)",
+            "#dce0e8",
+            "#dce0e8",
+            "--shadow-inset"
+        ],
+        "SHADOW_SUBTLE": [
+            "Shadow (subtle)",
+            "#e6e9ef",
+            "#e6e9ef",
+            "--shadow-subtle"
+        ],
+        "STATE_BURIED": [
+            "Buried",
+            "#8c8fa1",
+            "#8c8fa1",
+            "--state-buried"
+        ],
+        "STATE_LEARN": [
+            "Learn",
+            "#d20f39",
+            "#d20f39",
+            "--state-learn"
+        ],
+        "STATE_MARKED": [
+            "Marked",
+            "#df8e1d",
+            "#df8e1d",
+            "--state-marked"
+        ],
+        "STATE_NEW": [
+            "New",
+            "#dd7878",
+            "#dd7878",
+            "--state-new"
+        ],
+        "STATE_REVIEW": [
+            "Review",
+            "#40a02b",
+            "#40a02b",
+            "--state-review"
+        ],
+        "STATE_SUSPENDED": [
+            "Suspended",
+            "#6c6f85",
+            "#6c6f85",
+            "--state-suspended"
+        ]
+    },
+    "version": {
+        "major": 2,
+        "minor": 4
+    }
+}
